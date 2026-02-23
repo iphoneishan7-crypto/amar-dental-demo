@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500&display=swap');
+
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply font-['Roboto',_sans-serif] bg-slate-50 text-slate-700;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-['Poppins',_sans-serif] font-semibold text-slate-800;
+  }
+}
+
+@layer utilities {
+  .background-container {
+    @apply absolute top-0 left-0 right-0 bottom-0 overflow-hidden;
+  }
+
+  .circle {
+    @apply absolute rounded-full bg-cyan-100/30;
+    animation: move 25s linear infinite alternate;
+  }
+
+  .c1 {
+    width: 300px;
+    height: 300px;
+    top: 10%;
+    left: 5%;
+    animation-duration: 32s;
+  }
+  .c2 {
+    width: 400px;
+    height: 400px;
+    top: 20%;
+    left: 60%;
+    animation-duration: 40s;
+  }
+  .c3 {
+    width: 250px;
+    height: 250px;
+    top: 65%;
+    left: 15%;
+    animation-duration: 28s;
+  }
+  .c4 {
+    width: 150px;
+    height: 150px;
+    top: 70%;
+    left: 80%;
+    animation-duration: 35s;
+  }
+
+  @keyframes move {
+    from {
+      transform: translate(0, 0) rotate(0deg) scale(1);
+    }
+    to {
+      transform: translate(40px, 80px) rotate(90deg) scale(1.2);
+    }
+  }
+}
